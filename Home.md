@@ -1,3 +1,4 @@
 欢迎来到EmployeeDIR Wiki！
-| 目录 |
-| 历史 |
+
+* 目录 *
+[历史](https://github.com/GLgele/EmployeesDIR/wiki/%E5%8E%86%E5%8F%B2)
