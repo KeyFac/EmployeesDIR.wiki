@@ -1,4 +1,5 @@
 欢迎来到EmployeeDIR Wiki！
+Welcome to EmployeeDIR wiki!
 
 [返回](https://github.com/GLgele/EmployeesDIR)
 ***
