@@ -1,3 +1,5 @@
+[主页](Home)
+
 Clone: https://github.com/GLgele/EmployeesDIR.wiki.git
 
 Or https://gitee.com/GLgele/EmployeesDIR.wiki.git (China Gitee)
